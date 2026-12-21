@@ -8,7 +8,6 @@
 
 extern "C" {
 
-// Returns [bpm, bpmConfidence, keyTonic, keyMinor(0/1), keyScore, bassRatio, brightRatio, rmsDb, peakDb, crestDb, durationSec]
 JNIEXPORT jdoubleArray JNICALL
 Java_com_mixdj_studio_core_NativeDsp_analyze(JNIEnv* env, jobject, jshortArray pcm, jint sampleRate) {
     const jsize n = env->GetArrayLength(pcm);
@@ -25,7 +24,6 @@ Java_com_mixdj_studio_core_NativeDsp_analyze(JNIEnv* env, jobject, jshortArray p
     return out;
 }
 
-// Full 24-param pro render chain
 JNIEXPORT jshortArray JNICALL
 Java_com_mixdj_studio_core_NativeDsp_renderPro(
     JNIEnv* env, jobject,
@@ -74,7 +72,6 @@ Java_com_mixdj_studio_core_NativeDsp_renderPro(
     return out;
 }
 
-// Compute FFT spectrum magnitudes (0..1) from an interleaved stereo PCM window
 JNIEXPORT jfloatArray JNICALL
 Java_com_mixdj_studio_core_NativeDsp_computeSpectrum(
     JNIEnv* env, jobject,
@@ -96,7 +93,6 @@ Java_com_mixdj_studio_core_NativeDsp_computeSpectrum(
     return out;
 }
 
-// Blend two stereo PCM tracks with an equal-power crossfade transition
 JNIEXPORT jshortArray JNICALL
 Java_com_mixdj_studio_core_NativeDsp_renderCrossfadeMix(
     JNIEnv* env, jobject,

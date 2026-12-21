@@ -514,7 +514,7 @@ class MainActivity : ComponentActivity() {
                                         val updated = listOf(cp) + customPresets
                                         customPresets = updated
                                         prefs.saveCustomPresets(updated)
-                                        showMessage(t(lang, "تم حفظ البريست "$name"", "Saved preset "$name""))
+                                        showMessage(t(lang, "تم حفظ البريست \"$name\"", "Saved preset \"$name\""))
                                     },
                                     onDeleteCustomPreset = { id ->
                                         val updated = customPresets.filterNot { it.id == id }
@@ -779,7 +779,7 @@ class MainActivity : ComponentActivity() {
                 )
                 recents = prefs.loadRecentProjects()
                 progress = 1f
-                showMessage(t(lang, "تم فتح "${decoded.title}" بنجاح", "Loaded "${decoded.title}""))
+                showMessage(t(lang, "تم فتح \"${decoded.title}\" بنجاح", "Loaded \"${decoded.title}\""))
             } catch (t: Throwable) {
                 showMessage("Error: ${t.message ?: "Unable to decode audio"}")
             } finally {

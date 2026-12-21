@@ -143,7 +143,7 @@ object AudioExporter {
         format: ExportFormat,
         onProgress: (Float) -> Unit = {},
     ): Pair<Uri, String> {
-        val cleanName = baseName.replace(Regex("[\\/:*?"<>|]"), "_").trim().ifBlank { "MIX_DJ_EXPORT" }
+        val cleanName = baseName.replace(Regex("""[\/:*?"<>|]"""), "_").trim().ifBlank { "MIX_DJ_EXPORT" }
         val fileName = "$cleanName.${format.ext}"
 
         val tempFile = createExportCacheFile(context, fileName)
@@ -208,7 +208,7 @@ object AudioExporter {
         format: ExportFormat,
         onProgress: (Float) -> Unit = {},
     ): Uri {
-        val cleanName = baseName.replace(Regex("[\\/:*?"<>|]"), "_").trim().ifBlank { "MIX_DJ_EXPORT" }
+        val cleanName = baseName.replace(Regex("""[\/:*?"<>|]"""), "_").trim().ifBlank { "MIX_DJ_EXPORT" }
         val file = createExportCacheFile(context, "$cleanName.${format.ext}")
         if (format == ExportFormat.WAV) {
             FileOutputStream(file).use { writeWav(it, pcm, sampleRate) }

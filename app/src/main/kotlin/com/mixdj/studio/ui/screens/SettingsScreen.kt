@@ -310,10 +310,8 @@ fun SettingsScreen(
                 Text(
                     t(
                         lang,
-                        "محرك معالجة صوتي C++17 أصلي (Freeverb + Ping-Pong Delay + 8D Spatial Orbit + 10-Band EQ + Tape Saturation + DJ Filter + Bus Compressor + Radix-2 FFT).
-تم التطوير بواسطة MIX • Mohamed Hasan",
-                        "Native C++17 DSP engine (Freeverb + Ping-Pong Delay + 8D Spatial Orbit + 10-Band Graphic EQ + Tape Saturation + DJ Filter + Bus Compressor + Radix-2 FFT).
-Think Beyond. Build Different. — MIX • Mohamed Hasan",
+                        "محرك معالجة صوتي C++17 أصلي (Freeverb + Ping-Pong Delay + 8D Spatial Orbit + 10-Band EQ + Tape Saturation + DJ Filter + Bus Compressor + Radix-2 FFT).\nتم التطوير بواسطة MIX • Mohamed Hasan",
+                        "Native C++17 DSP engine (Freeverb + Ping-Pong Delay + 8D Spatial Orbit + 10-Band Graphic EQ + Tape Saturation + DJ Filter + Bus Compressor + Radix-2 FFT).\nThink Beyond. Build Different. — MIX • Mohamed Hasan",
                     ),
                     color = StudioColors.TextMuted,
                     fontSize = 11.5.sp,

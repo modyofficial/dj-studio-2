@@ -22,10 +22,10 @@ class PresetsUnitTest {
     fun blendZeroReturnsNeutral() {
         val b = Presets.blendWithOriginal(Presets.find("8d_slowed").params, 0f)
         assertEquals(1.0, b.rate, 1e-6)
-        assertEquals(0f, b.wet, 1e-6)
-        assertEquals(0f, b.spatial8dAmount, 1e-6)
-        assertEquals(0f, b.delayWet, 1e-6)
-        assertEquals(1f, b.stereoWidth, 1e-6)
+        assertEquals(0f, b.wet, 1e-6f)
+        assertEquals(0f, b.spatial8dAmount, 1e-6f)
+        assertEquals(0f, b.delayWet, 1e-6f)
+        assertEquals(1f, b.stereoWidth, 1e-6f)
     }
 
     @Test

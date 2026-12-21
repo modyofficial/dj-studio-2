@@ -220,7 +220,7 @@ fun LibraryScreen(
                     Icon(Icons.Rounded.LibraryMusic, contentDescription = null, tint = StudioColors.TextMuted, modifier = Modifier.size(40.dp))
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        t(lang, "لا توجد ملفات مطابقة. جرّب زر "تصفح" لاختيار ملف من أي مجلد.", "No matching tracks. Tap "Files" to pick audio from any folder."),
+                        t(lang, "لا توجد ملفات مطابقة. جرّب زر \"تصفح\" لاختيار ملف من أي مجلد.", "No matching tracks. Tap \"Files\" to pick audio from any folder."),
                         color = StudioColors.TextSecondary,
                         fontSize = 12.5.sp,
                     )

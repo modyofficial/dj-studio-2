@@ -325,8 +325,8 @@ fun HomeScreen(
                     Text(
                         t(
                             lang,
-                            "لم يتم فتح أي ملف بعد. اضغط "فتح ملف صوتي" أو انتقل إلى تبويب "المكتبة" لاستعراض أغاني جهازك.",
-                            "No recent tracks yet. Tap "Open Audio" or open the Library tab to browse your phone's music.",
+                            "لم يتم فتح أي ملف بعد. اضغط \"فتح ملف صوتي\" أو انتقل إلى تبويب \"المكتبة\" لاستعراض أغاني جهازك.",
+                            "No recent tracks yet. Tap \"Open Audio\" or open the Library tab to browse your phone's music.",
                         ),
                         color = StudioColors.TextMuted,
                         fontSize = 12.sp,
